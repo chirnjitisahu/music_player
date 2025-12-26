@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
     return BlocProvider(
       create: (_) => AudioBloc(AudioRepository()),
       child: MaterialApp(
-        title: 'MP3 Player',
+        title: 'MP3 Playertitle test1123456',
         theme: ThemeData(primarySwatch: Colors.blue),
         home: PlayerScreen(),
       ),
